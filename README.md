@@ -1,6 +1,6 @@
   # Hi there 👋 I'm sumin
 
-  ### Full-Stack Engineer
+  ### Product Engineer
 
   - 👨‍💻 Building production web and cross-platform mobile apps end-to-end
   - 📱 React Native + Expo on mobile, Next.js on web, all backed by TypeScript everywhere
